@@ -259,13 +259,15 @@ void main() {
     // Navigate to Why Homoeopathy
     await tester.tap(find.text('Why Homoeopathy').first);
     await tester.pumpAndSettle();
-    expect(find.text('What is Homoeopathy?'), findsOneWidget);
+    expect(find.text('More Than Symptom Relief'), findsOneWidget);
+    expect(find.text('The Homoeopathy Way'), findsOneWidget);
     expect(find.text('Developed by Thirumani IT Solutions'), findsOneWidget);
 
     // Navigate to Timings
     await tester.tap(find.text('Timings').first);
     await tester.pumpAndSettle();
-    expect(find.text('Weekly Consultation Schedule'), findsOneWidget);
+    expect(find.text('Our Clinic Timings'), findsOneWidget);
+    expect(find.text('Weekly Schedule at a Glance'), findsOneWidget);
     expect(find.text('Developed by Thirumani IT Solutions'), findsOneWidget);
 
     // Navigate to Contact

@@ -565,7 +565,13 @@ INSERT INTO public.site_highlights (section_key, slug, title, subtitle, icon_key
 -- Contact Page Online Consultation 3 features
 ('online_consult_features', 'online-1', 'Video Consultation', 'Consult from home via secure video call', 'video', 1),
 ('online_consult_features', 'online-2', 'Phone / WhatsApp Consultation', 'Easy follow-ups & medicine guidance', 'phone', 2),
-('online_consult_features', 'online-3', 'Simple & Convenient', 'Book, consult and get your medicines delivered as advised', 'chat', 3)
+('online_consult_features', 'online-3', 'Simple & Convenient', 'Book, consult and get your medicines delivered as advised', 'chat', 3),
+
+-- Why Homoeopathy Page "The Homoeopathic Approach" 4 principle cards
+('homoeopathy_approach', 'approach-1', 'Treats the Root Cause', 'Identifies the underlying cause of illness instead of only suppressing symptoms for short-term comfort.', 'person', 1),
+('homoeopathy_approach', 'approach-2', 'Gentle & Natural', 'Safe, diluted natural medicines with no harmful side effects or dependency, suitable for daily use.', 'leaf', 2),
+('homoeopathy_approach', 'approach-3', 'Treats the Whole Person', 'Considers physical, mental and emotional health, lifestyle, habits and individual constitution.', 'heart', 3),
+('homoeopathy_approach', 'approach-4', 'Boosts Natural Healing', 'Stimulates the body''s innate self-healing ability to restore balance and long-term wellness.', 'shield_leaf', 4)
 ON CONFLICT (slug) DO UPDATE SET
   section_key = EXCLUDED.section_key,
   title = EXCLUDED.title,
@@ -643,23 +649,99 @@ INSERT INTO public.page_contents (page_key, badge_text, title_line1, title_line2
 (
   'why_homoeopathy',
   'WHY HOMOEOPATHY',
-  'Healing That',
-  'Goes Deeper',
-  'Gentle, Safe & Root-Cause Focused Medicine',
-  'Homoeopathy stimulates your body''s natural self-healing capacity using individualised, side-effect-free remedies suited for children, adults, and seniors.',
+  'Why',
+  'Homoeopathy?',
+  'Healing That Treats the Root Cause, Not Just the Symptoms.',
+  'A safe, natural and time-tested system of medicine that supports the body''s own healing ability — for lasting relief in acute and chronic complaints.',
   '{
-    "what_is_heading": "What is Homoeopathy?",
-    "what_is_description": "Homoeopathy is a natural system of medicine that treats the individual as a whole. It uses highly diluted, potentised remedies that stimulate the body''s own healing response — safe, gentle and without harmful side effects."
+    "approach_eyebrow": "THE HOMOEOPATHIC APPROACH",
+    "approach_heading": "More Than Symptom Relief",
+    "approach_highlight": "Root-Cause",
+    "approach_subtitle": "Homoeopathy looks deeper — understanding you as a whole and supporting your natural vitality.",
+    "conventional_title": "Conventional Symptom Care",
+    "conventional_points": [
+      "Often focuses on temporary symptom suppression",
+      "May have side effects with long-term use",
+      "Risk of recurrence of complaints",
+      "Multiple medicines for multiple symptoms"
+    ],
+    "homoeo_way_title": "The Homoeopathy Way",
+    "homoeo_way_points": [
+      "Addresses root cause & underlying susceptibility",
+      "Safe, natural & well-tolerated",
+      "Aims for long-term, lasting relief",
+      "One personalised remedy for the whole person"
+    ],
+    "who_eyebrow": "WHO IT HELPS",
+    "who_heading": "Benefits for Everyone, Every Stage of Life",
+    "who_subtitle": "From infants to elderly — homoeopathy is gentle enough for all.",
+    "life_stages": [
+      {
+        "title": "Children",
+        "icon": "children",
+        "image": "assets/images/stage_children.jpg",
+        "description": "Gentle, safe and effective for immunity, growth, allergies, cough, fever & behavioural concerns."
+      },
+      {
+        "title": "Women",
+        "icon": "women",
+        "image": "assets/images/stage_women.jpg",
+        "description": "Support for menstrual issues, PCOD, thyroid, skin, hair, fertility and overall hormonal balance."
+      },
+      {
+        "title": "Adults",
+        "icon": "person",
+        "image": "assets/images/stage_adults.jpg",
+        "description": "Relief in lifestyle disorders, digestive issues, stress, migraine, skin & respiratory complaints."
+      },
+      {
+        "title": "Elderly",
+        "icon": "people",
+        "image": "assets/images/stage_elderly.jpg",
+        "description": "Safe long-term care for joint pain, arthritis, chronic weakness and age-related complaints."
+      }
+    ],
+    "acute_chronic_heading": "Homoeopathy for Acute & Chronic Complaints",
+    "acute_title": "Acute Complaints",
+    "acute_description": "Fever, cough, cold, pain, infections — quick, gentle relief when you need it.",
+    "chronic_title": "Chronic Complaints",
+    "chronic_description": "Asthma, skin, joint pain, digestive, hormonal & lifestyle disorders — deep, long-term healing."
   }'::jsonb
 ),
 (
   'timings',
-  'CLINIC SCHEDULE',
-  'Clinic Timings &',
-  'Consultation Hours',
-  'In-Clinic Visits & Online Consultations',
-  'Visit Susmitha''s Homoeo Clinic during morning or evening consultation hours Monday to Saturday, or book a convenient online consultation from anywhere.',
-  '{}'::jsonb
+  'CLINIC TIMINGS',
+  'Clinic',
+  'Timings',
+  'Visit Us at a Time That Suits You',
+  'Walk in for in-clinic consultation or connect online from the comfort of your home. We are here to care for you Monday to Saturday, with morning and evening sessions.',
+  '{
+    "section_eyebrow": "PLAN YOUR VISIT",
+    "section_heading": "Our Clinic Timings",
+    "section_subheading": "We offer convenient morning and evening sessions from Monday to Saturday.\nSundays we remain closed so we can continue learning and caring better.",
+    "morning_features": [
+      "In-Clinic Consultation",
+      "Follow-up Visits",
+      "All Age Groups Welcome"
+    ],
+    "evening_features": [
+      "In-Clinic Consultation",
+      "Online Consultation",
+      "Follow-up & New Patients"
+    ],
+    "sunday_features": [
+      "Clinic Closed",
+      "Online Consultation Not Available",
+      "For emergencies, please call or WhatsApp"
+    ],
+    "online_banner_title": "Online Consultation Available",
+    "online_banner_desc": "Consult from anywhere — connect with Dr. Ch.L.S. Susmitha via call or WhatsApp. Same timings as clinic, personalised care at your doorstep.",
+    "online_banner_points": [
+      "Video / Phone Consultation",
+      "Easy Prescription & Follow-up",
+      "For All Age Groups"
+    ]
+  }'::jsonb
 ),
 (
   'contact',

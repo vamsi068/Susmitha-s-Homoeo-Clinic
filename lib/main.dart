@@ -142,28 +142,35 @@ class _ClinicRootHostState extends State<_ClinicRootHost> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const LotusCaduceusMark(size: 64),
+            const LotusCaduceusMark(size: 76),
             const SizedBox(height: 16),
             Text(
-              "Susmitha's Homoeo Clinic",
+              "Susmitha's",
               style: ClinicTheme.serifDisplay(
-                size: 26,
+                size: 30,
                 color: ClinicColors.deepTealHeading,
+                height: 1.05,
               ),
             ),
-            const SizedBox(height: 14),
-            const SizedBox(
-              width: 28,
-              height: 28,
-              child: CircularProgressIndicator(
-                strokeWidth: 2.6,
-                color: ClinicColors.primaryTeal,
-              ),
-            ),
-            const SizedBox(height: 10),
             Text(
-              'Loading live clinic data from Supabase...',
-              style: ClinicTheme.body(size: 13, color: ClinicColors.textMuted),
+              'Homoeo Clinic',
+              style: ClinicTheme.serifDisplay(
+                size: 24,
+                weight: FontWeight.w600,
+                fontStyle: FontStyle.italic,
+                color: ClinicColors.primaryTeal,
+                height: 1.15,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              'Natural Healing • Lasting Relief',
+              style: ClinicTheme.body(
+                size: 12.5,
+                weight: FontWeight.w500,
+                color: ClinicColors.textMuted,
+                letterSpacing: 0.4,
+              ),
             ),
           ],
         ),

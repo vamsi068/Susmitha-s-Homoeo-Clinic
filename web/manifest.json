@@ -1,11 +1,11 @@
 {
-    "name": "susmitha_homoeo_clinic",
-    "short_name": "susmitha_homoeo_clinic",
+    "name": "Susmitha's Homoeo Clinic",
+    "short_name": "Susmitha's Clinic",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#EAF6F3",
+    "theme_color": "#0A4E48",
+    "description": "Susmitha's Homoeo Clinic — Natural Healing, Lasting Relief. Personalised homoeopathic care by Dr. Ch.L.S. Susmitha, B.H.M.S. (PG-FHPC).",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

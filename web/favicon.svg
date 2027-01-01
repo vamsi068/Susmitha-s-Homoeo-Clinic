@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D5952"/>
+      <stop offset="100%" stop-color="#1A8479"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1D58A"/>
+      <stop offset="100%" stop-color="#C8A14B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <!-- Outer lotus petals -->
+  <path d="M32 42 Q12 40 8 24 Q22 25 32 39 Z" fill="#7BE0D2" opacity="0.78"/>
+  <path d="M32 42 Q52 40 56 24 Q42 25 32 39 Z" fill="#7BE0D2" opacity="0.78"/>
+  <!-- Mid lotus petals -->
+  <path d="M32 41 Q16 30 18 14 Q29 20 32 38 Z" fill="#47C4B5"/>
+  <path d="M32 41 Q48 30 46 14 Q35 20 32 38 Z" fill="#47C4B5"/>
+  <!-- Center lotus petal -->
+  <path d="M32 41 Q23 24 32 8 Q41 24 32 41 Z" fill="#B6F4EA"/>
+  <!-- Golden Caduceus staff & serpents -->
+  <line x1="32" y1="26" x2="32" y2="57" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="24.5" r="3.1" fill="#F1D58A"/>
+  <path d="M25 31 Q39 36 26 42 Q38 48 32 54.5" fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M39 31 Q25 36 38 42 Q26 48 32 54.5" fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linecap="round"/>
+</svg>
